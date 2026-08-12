@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+/app/build
+
+# Sensitive credentials
+backend/service-account.json
+/service-account.json
+launch/.env
+
+# Node + runtime state
+/node_modules/
+/data/
+# Local Gradle distribution (do not commit the entire SDK)
+gradle-8.6/
+gradlew.bat
+.kotlin/

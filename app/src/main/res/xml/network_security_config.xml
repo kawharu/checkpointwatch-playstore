@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+        All traffic now uses HTTPS (api.sevenkoapps.store).
+        Cleartext is disabled everywhere by default (Android 9+).
+    -->
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "535268281418",
+    "project_id": "checkpoint-watch-nz",
+    "storage_bucket": "checkpoint-watch-nz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:535268281418:android:18cc089122dc1d37582ab3",
+        "android_client_info": {
+          "package_name": "nz.co.checkpointwatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiJQesW8X_VaYE6z_zwMDi7UA1jtudG9Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

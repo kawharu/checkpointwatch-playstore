@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Alert rays: urgency without using official police insignia. -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFE14A"
+        android:strokeLineCap="round"
+        android:strokeWidth="4"
+        android:pathData="M54,20 L54,13 M34,25 L29,19 M74,25 L79,19" />
+
+    <!-- Scanner-eye silhouette: WATCH is the brand idea, radar is the function. -->
+    <path
+        android:fillColor="#07111E"
+        android:strokeColor="#00E7FF"
+        android:strokeWidth="5"
+        android:pathData="M18,54 C28,34 40,25 54,25 C68,25 80,34 90,54 C80,74 68,83 54,83 C40,83 28,74 18,54 Z" />
+
+    <!-- Inner scan rings. -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.42"
+        android:strokeWidth="2"
+        android:pathData="M54,54 m-23,0 a23,23 0,1 1,46 0 a23,23 0,1 1,-46 0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E7FF"
+        android:strokeAlpha="0.45"
+        android:strokeWidth="1.5"
+        android:pathData="M54,54 m-18,0 a18,18 0,1 1,36 0 a18,18 0,1 1,-36 0" />
+
+    <!-- Split red/blue emergency-light core. -->
+    <path
+        android:fillColor="#FF2D55"
+        android:pathData="M54,37 A17,17 0,0 0,54 71 Z" />
+    <path
+        android:fillColor="#147BFF"
+        android:pathData="M54,37 A17,17 0,0 1,54 71 Z" />
+
+    <!-- Road/checkpoint mark inside the scanner core. -->
+    <path
+        android:fillColor="#07111E"
+        android:pathData="M51,38 L57,38 L60,64 L54,71 L48,64 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52.5,41 L55.5,41 L57.5,62 L54,66 L50.5,62 Z" />
+    <path
+        android:fillColor="#FFE14A"
+        android:pathData="M53,45 L55,45 L55,51 L53,51 Z M53,55 L55,55 L55,61 L53,61 Z" />
+
+    <!-- Motion streaks make the mark feel fast and road-focused. -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.8"
+        android:strokeWidth="2.5"
+        android:pathData="M20,68 L29,68 M79,68 L88,68" />
+</vector>

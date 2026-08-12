@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Checkpoint Watch NZ</string>
+    <string name="map_description">Map showing police checkpoints, speed cameras, RBT sites, and road hazards across New Zealand.</string>
+    <string name="add_checkpoint">Report Checkpoint</string>
+    <string name="my_location">My Location</string>
+</resources>
